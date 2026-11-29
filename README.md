@@ -28,9 +28,3 @@
 </p>
 
 ---
-
-### 🚀 No que trabalho
-
-- Painéis web com autenticação, auditoria e controle de acesso por papéis
-- Integrações com ERP, WhatsApp Business API e plataformas de processos (BPM)
-- Dashboards de indicadores
