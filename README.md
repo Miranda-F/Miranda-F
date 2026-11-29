@@ -1,5 +1,3 @@
-# 👨‍💻 M. Franklin
-
 **`Desenvolvedor Full Stack`**
 
 <p align="left">
