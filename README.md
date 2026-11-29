@@ -2,8 +2,6 @@
 
 **`Desenvolvedor Full Stack`**
 
-Desenvolvo sistemas web e automações com foco em integrações de APIs, processos e painéis de gestão: do banco de dados à interface, com autenticação, auditoria e deploy em containers.
-
 <p align="left">
     <a href="https://github.com/Miranda-F?tab=followers">
         <img
